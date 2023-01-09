@@ -4,7 +4,6 @@ demo-build
 dist
 node_modules
 .rpt2_cache
-.vscode
 .docz
 docs/react-google-charts/
 cypress/videos
@@ -16,3 +15,4 @@ coverage
 # OS stuff
 ._*
 .DS_Store
+config.bat

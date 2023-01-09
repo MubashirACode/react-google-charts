@@ -13,9 +13,9 @@
   },
   "scripts": {
     "emitDeclarations": "tsc --skipLibCheck --emitDeclarationOnly",
-    "build": "rollup -c & yarn emitDeclarations",
-    "start:storybook": "start-storybook -p 6006 --ci",
-    "build:storybook": "del ./storybook-static; NODE_ENV=production build-storybook",
+    "build": "node init && rollup -c & yarn emitDeclarations",
+    "start:storybook": "node init && start-storybook -p 6006 --ci",
+    "build:storybook": "node init && del ./storybook-static; NODE_ENV=production build-storybook",
     "format:src": "prettier --write 'src/**/*.{js,jsx,ts,tsx}'",
     "format:test": "prettier --write 'test/**/*.{js,jsx,ts,tsx}'",
     "format:sandboxes": "prettier --write 'sandboxes/**/*.{js,jsx,ts,tsx}'",
